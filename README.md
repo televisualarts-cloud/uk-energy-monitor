@@ -1,4 +1,4 @@
-# UK Energy Monitor
+# UK & Ireland Energy Monitor
 
 **Version 1.0.0** (19 December 2026). Release versions apply to the whole project; each file also carries its own `YYMMDD.N` build tag.
 
@@ -936,4 +936,4 @@ under it. Everything from 19 December 2026 on is under PolyForm Strict only.
 
 ---
 
-*README build 261219.3*
+*README build 261219.4*

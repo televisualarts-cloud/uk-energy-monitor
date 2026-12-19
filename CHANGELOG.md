@@ -18,6 +18,7 @@ exact tag.
 
 ## 2026-12-19
 
+- **README title *UK & Ireland Energy Monitor***, matching the dashboard's page title and the v1.0.0 release name. (README 261219.4)
 - **v1.0.0 — first public release** at github.com/televisualarts-cloud/uk-energy-monitor. Release versions (`vMAJOR.MINOR.PATCH`, git tags on the public repo) cover the whole project; the per-file `YYMMDD.N` build tags carry on unchanged. `publish.sh` takes an optional version as a second argument and tags the published commit with it. (README 261219.3)
 - **Licence: MIT → PolyForm Strict 1.0.0.** Commercial use, distribution and modification now need written permission from Andy Smith, G7IZU (contact via github.com/televisualarts-cloud). Versions published before 19 Dec stay MIT.
   - `LICENSE`: the official PolyForm Strict 1.0.0 text, with a required notice and the MIT cut-off above it.

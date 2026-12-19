@@ -1,5 +1,7 @@
 # UK Energy Monitor
 
+**Version 1.0.0** (19 December 2026). Release versions apply to the whole project; each file also carries its own `YYMMDD.N` build tag.
+
 A dashboard for monitoring the GB electricity grid and GB gas supply in real time. It also shows live power cuts across the UK & Ireland, rain, river levels and flood warnings for England (from the Environment Agency), and — if you're an Octopus Energy customer — your own household electricity and gas usage and cost.
 
 **Full disclosure:** This project was vibe-coded with Claude Opus 4.8 and Opus 5.5. Errors are probable, but when found they get corrected. A guiding principle throughout is *honesty over plausibility* — anything estimated, derived or out of date is labelled as such rather than presented as hard fact.
@@ -920,7 +922,7 @@ A control-room style page: the GB transmission network at true scale with modell
 - `CHANGELOG.md` — what changed and when, with each file's own build history at the end.
 - `WEATHER_ALERT_DESIGN.md` — how the rain engine works: gauges, sea points, tracking, the approach alert and its tuning values.
 - `KNOWN_ISSUES.md` — known issues and open questions.
-- `publish.sh` — publishes the current `main` to the public repo as one new commit, without the private history.
+- `publish.sh` — publishes the current `main` to the public repo as one new commit, without the private history; `bash publish.sh "message" v1.2.3` also tags it as a release.
 - `LICENSE` — PolyForm Strict License 1.0.0 (see Licence below).
 
 ## Licence
@@ -934,4 +936,4 @@ under it. Everything from 19 December 2026 on is under PolyForm Strict only.
 
 ---
 
-*README build 261219.2*
+*README build 261219.3*

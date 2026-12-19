@@ -1,0 +1,105 @@
+# ─── GB Energy Monitor · .gitignore ───────────────────────────────
+# Runtime-generated data and, above all, anything holding credentials.
+# NONE of these should ever be committed — especially in a public repo.
+
+# ── Credentials / secrets (NEVER COMMIT) ──
+octopus_config.json
+openweather_key.json
+powercut_keys.json
+*_key.json
+*_keys.json
+*_config.json
+*.key
+*.pem
+.env
+.env.*
+
+# ── Runtime caches, budgets, last-good snapshots ──
+openweather_budget.json
+weather_last_good.json
+bmu_locations.json
+bmu_registry.json
+gauge_mutes.json
+rain_home.json
+rain_max_hist.json
+home_temp_history.json
+server_port.json
+powercut_watch.json
+outcode_centroids.json
+node_names.json
+node_names.tmp
+osm_sites.json
+osm_sites.tmp
+repd_sites.json
+repd_sites.tmp
+dno_ecr.json
+dno_ecr.tmp
+dno_lines.json
+dno_lines.tmp
+dno_lines/
+b6_log.json
+gsp_log.json
+bnd_log.json
+etys_ratings.json
+etys_boundaries.json
+
+# ── Logs / accumulating history ──
+margin_history.json
+gas_history.json
+alert_history.json
+alert_dismissed.json
+alert_dismissed.json.tmp
+alert_history/
+octopus_history/
+rain_episodes-*.jsonl
+rain_threats-*.jsonl
+powercuts-*.jsonl
+powercut_last_ids.json
+gas_probe-*.jsonl
+gas_flows-*.jsonl
+windcuts-*.jsonl
+windcuts_state.json
+windcuts_binstats.json
+api_calls.jsonl
+api_usage_daily.json
+om_debug.jsonl
+pressure_history.json
+winddir_history.json
+wind_budget.json
+forecast_window.json
+ring_sample_ts.json
+wall_history.json
+captures/
+reservoir_levels-*.jsonl
+reservoir_cache.json
+reservoir_company_log.jsonl
+reservoir_store.json
+reservoir_store.bak.json
+balancing_store.json
+balancing_store.bak.json
+gas_storage_store.json
+gas_storage_store.tmp
+balancing_store.tmp
+
+# ── Local working files (not part of the app) ──
+catalogue_raw.json
+catalogue_matches.txt
+dno_boundaries.json
+*.pdf
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── Editor / OS cruft ──
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
